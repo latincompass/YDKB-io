@@ -1,0 +1,89 @@
+<div id="mykbd">
+    <div id="kbd-info" value-type="lufa_msd_ble" style="display: none;" ></div>
+    <div id="mycase" class="mycase" style="--left:calc(54px*10 - 0.5px); --top:27.5px">
+        <div class="kbdbg-mask bevel" style="margin: 0 -18px -12px -18px; height: 14px; width: 440px; top: 242px; border-radius: 0 7px 0 12px;border-color: rgba(255,255,255,0.2) rgba(255,255,255,0.15) transparent transparent;"></div>
+        <div class="kbdbg-mask bevel" style="margin: 0 -18px -12px -18px; height: 14px; width: 78px; left: 620px; top: 242px; border-radius: 7px 0 12px 0;border-color: rgba(255,255,255,0.2) transparent transparent rgba(255,255,255,0.15);"></div>
+        <div class="kbdbg-inner kbd-led led0" style="left: var(--left); top: var(--top); background-color: #ff0000"></div>
+        <div class="kbdbg-inner kbd-led led2" style="left: var(--left); top: calc(var(--top) + 33.75px); background-color: #00ff00"></div>
+        <div class="kbdbg-inner kbd-led led4" style="left: var(--left); top: calc(var(--top) + 33.75px*2);; background-color: #0088ff"></div>
+     </div>
+    <div class="mykeycap1 bl-key">Q</div>
+    <div class="mykeycap1 col100">W</div>
+    <div class="mykeycap1 col200">E</div>
+    <div style="margin-left: calc(54px / 8);">
+        <div class="mykeycap2 col325">R</div>
+        <div class="mykeycap2 col425">T</div>
+        <div class="mykeycap2 col525">Y</div>
+    </div>
+    <div class="mykeycap1 col675">U</div>
+    <div class="mykeycap1 col775">I</div>
+    <div class="mykeycap1 col875">O</div>
+
+    <div class="mykeycap2 col1025">P</div>
+    <div class="mykeycap2 col1125">BS</div>
+
+    <div class="mykeycap2 w125 row125">A</div>
+    <div class="mykeycap1 row125 col125">S</div>
+    <div class="mykeycap1 row125 col225">D</div>
+    <div class="mykeycap1 homing row125 col325">F</div>
+    <div class="mykeycap1 row125 col425">G</div>
+    <div class="mykeycap1 row125 col525">H</div>
+    <div class="mykeycap1 homing row125 col625">J</div>
+    <div class="mykeycap1 row125 col725">K</div>
+    <div class="mykeycap3 w150 row125 col825">L</div>
+
+    <div class="mykeycap1 row125 col1025">;</div>
+    <div class="mykeycap3 row125 col1125">Enter</div>
+
+    <div class="mykeycap2 w175 row225">Z</div>    
+    <div class="mykeycap1 row225 col175">X</div>
+    <div class="mykeycap1 row225 col275">C</div>
+    <div class="mykeycap1 row225 col375">V</div>
+    <div class="mykeycap1 row225 col475">B</div>
+    <div class="mykeycap1 row225 col575">N</div>
+    <div class="mykeycap1 row225 col675">M</div>
+    <div class="mykeycap1 row225 col775">,</div>
+
+    <div class="mykeycap2 row250 col900">Up</div>
+    <div class="mykeycap1 row225 col1025">.</div>
+    <div class="mykeycap1 row225 col1125">/</div>
+
+    <div class="mykeycap2 w125 row325">Ctrl</div>
+    <div class="mykeycap2 w125 row325 col125">Alt</div>
+    <div class="mykeycap1 space w200 row325 col250">Menu</div>
+    <div class="mykeycap1 space w200 row325 col450">Space</div>
+    <div class="mykeycap2 w125 row325 col650">Win</div>
+    <div class="mykeycap2 row350 col800">Left</div>
+    <div class="mykeycap2 row350 col900">Down</div>
+    <div class="mykeycap2 row350 col1000">Right</div>
+    <div class="mykeycap1 row325 col1125">RCtrl</div>
+</div>
+
+<div id="kbd-macrofn" style="clear: both; display: none">
+    <li id="code-0xf301" title="<kt>Esc</kt>键，和<kt>LShift</kt>或<kt>RShift</kt>一起按时为<kt>~</kt>">~<br>Esc</li>
+    <li id="code-0xf201" title="<kt>Esc</kt>键，和<kt>LShift</kt>一起按时为<kt>~</kt>">~(L)<br>Esc</li>
+    <li id="code-0xf101" title="<kt>Esc</kt>键，和<kt>RShift</kt>一起按时为<kt>~</kt>">~(R)<br>Esc</li>
+    <li id="code-0xf005" title="<kt>4$</kt>键，和<kt>LAlt</kt>一起按时为执行<kt>Alt+F4</kt>">4 $<br>F4</li>
+    <li id="code-0xf004" title="正常按<kt>空格键</kt>，但是和<kt>Shift</kt>一起按时不会生效，防止某些输入法切换到全角">Space2</li>
+    <li id="code-0xf002" title="单按清除键盘按键状态，和<kt>左Ctrl</kt>一起按时为重启键盘，此时若按住左上角键不放则进入刷机模式">Reset</li>
+    <li id="code-0xf003" title="锁win">Win<br>Lock</li>
+    <li id="code-0xf100" class="rowstart" title='<kt>Enter</kt>键，当<kt>右Shift</kt>按下时再按为<kt>"</kt>'>"(R)<br>Enter</li>
+    <li id="code-0xf600" title="<kt>,<</kt>键，和<kt>右Shift</kt>一起按时为<kt>?</kt>">?(R)<br><,</li>
+    <li id="code-0xf200" title="<kt>>.</kt>键，和<kt>右Shift</kt>一起按时为<kt>?</kt>">?(R)<br>&gt;.</li>
+    <li id="code-0xf300" title="<kt>Up</kt>键，和<kt>右Shift</kt>一起按时为<kt>?</kt>">?(R)<br>↑</li>
+    <li id="code-0xf400" title="<kt>L</kt>键，和<kt>右Shift</kt>一起按时为<kt>:</kt>">:(R)<br>L</li>
+    <li id="code-0xf500" title="<kt>Backspace</kt>键，和<kt>右Shift</kt>一起按时为<kt>|</kt>">|(R)<br>BS</li>
+    <div id="ble51_control_keys_v2"></div>
+    <div id="rgb_control_keys"></div>
+    <li id="code-0xfd0a" title="RGB模式下单独开关轴(Switch)灯(RGB)"><i style="font-size:18px" class="fa  fa-toggle-on"></i><br>SRGB</li>
+</div>
+<div id="kbd-firmware" style="clear: both; display: none" value-keymapaddr="0x6000" value-format="bin" value-filename="1800QAZ">></div>
+<div id="kb_ledmap"  style="display: none">
+    <li id="kb_ledmap-0" value="16" class="rgb_color conn_mode" title="LED1">LED1</li>
+    <li id="kb_ledmap-2" value="17" class="rgb_color conn_mode" title="LED2">LED2</li>
+    <li id="kb_ledmap-4" value="18" class="rgb_color conn_mode" title="LED3">LED3</li>
+</div>
+<div id="kb-preset_keymap"  style="display: none">
+    <li id="kb-preset_keymap-0" value-keymap="H4sIAAAAAAAAA82Va24bMQyELzQ/xDd1FiP3v0aH2jh10vSBokgNAXRWJofkR65zu91MFjLCAguSyScXr0QgUWhs8EoEohCDOCRecJOEFKQhG7qgAlWoQR0a0IQWtNFlBlswYYwp5snBXJawgjVsIyV3IrWoMpYVGNzhAU94MdQbvhELIQhFGMIZt/m36qZ/JK8aQTW2MzpIY2DSjZ1QvpCN3KiFEpSiDOWoAJutQjVqM6IXWtBKDErFdnSgk62g+yHnFmzFNmzHHiTsYRejNpPsoTZ92CIidi2LbFYNHto4No+tY/vYYVk2uIeXDPJhPtAlqEPiNp+jSd9RG61R0nvqi8fkVVKnzI16r2cgMB6cBB+zevDOIIbv0J6sw/gazAzOxt1nXoRolDjjkwv2AP6OG4+wfc2UXK+8h3wr/cteaymWKTPGyLf6Xs+p4peHe1pnC2dfx/a5b4pXy/os5PeiDx5vVX50GZ5ubCZDuSkacTUozlYJYhbJB8c1SFI6Uu/g+sVbZlvrPnhJ32ct7KyknIv8aenzEtS8Ex+qX5/2/scMVJs+ysq5PJ9M5i9xfnb4gl8476jZz/27VD8UNxc0zXff7z3UHnT9kI91JrBT/3mR/99jNuttGQ+v+aHl2t1X7xmL/mqPwRLyw/iftNqvY/IclTyLx/v/hc9d6xcRefkGSsXyJAEKAAA=" title="test">QAZ Default</li>
+</div>
+<div id="kb-changelog-url" href="1800qaz" style="display: none;"></div>
